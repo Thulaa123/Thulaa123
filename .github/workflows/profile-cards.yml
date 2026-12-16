@@ -1,0 +1,54 @@
+name: Profile cards
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 0 * * *'
+  push:
+    branches: [main]
+    paths:
+      - 'profile/**'
+      - '!profile/cards/**'
+      - 'package.json'
+      - 'package-lock.json'
+      - '.github/workflows/profile-cards.yml'
+
+permissions:
+  contents: write
+concurrency:
+  group: profile-cards
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          ref: main
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - name: Fetch public GitHub activity
+        run: node profile/fetch.mjs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Render and verify both themes
+        run: |
+          npm run render
+          npm test
+          python3 -c "from pathlib import Path; from xml.etree import ElementTree as ET; [ET.parse(f) for f in Path('profile/cards').glob('*.svg')]"
+      - name: Publish only changed cards and README
+        run: |
+          git add -- README.md profile/cards/*.svg
+          if git diff --cached --quiet; then
+            echo 'Profile already up to date'
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh profile README and contribution cards'
+          git push origin HEAD:main

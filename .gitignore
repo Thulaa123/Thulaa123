@@ -1,3 +1,6 @@
 __pycache__/
 *.pyc
 .stats-venv/
+
+node_modules/
+profile/data/

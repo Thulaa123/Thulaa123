@@ -1,0 +1,54 @@
+{
+  "username": "Thulaa123",
+  "name": "Thulana",
+  "fullName": "Thulana Vinnath",
+  "role": "Software Engineer",
+  "focus": "Google Cloud, AI & web development",
+  "location": "Sri Lanka",
+  "website": "https://thulana.me/",
+  "photo": { "file": "avatar.jpg", "left": 209, "top": 106, "size": 96, "background": 130, "rightEdge": 34 },
+  "about": [
+    { "message": "Wrote a Google Cloud lab guide for DevFest Sri Lanka", "date": "Dec 2026" },
+    { "message": "Published a Sri Lankan privacy guide for coding agents", "date": "Dec 2026" },
+    { "message": "Made an npm CLI for Next.js routes and layouts", "date": "Aug 2024" },
+    { "message": "Joined GitHub", "date": "Dec 2020" }
+  ],
+  "stack": [
+    ["JavaScript", "Javascript"], ["TypeScript", "Typescript"], ["Python", "Python"], ["Go", "Go"],
+    ["Dart", "Dart"], ["PHP", "Php"], ["React", "React"], ["Node.js", "Nodedotjs"],
+    ["Flutter", "Flutter"], ["Laravel", "Laravel"], ["Google Cloud", "Googlecloud"], ["Firebase", "Firebase"],
+    ["Docker", "Docker"], ["Cloudflare", "Cloudflare"], ["MongoDB", "Mongodb"], ["MySQL", "Mysql"]
+  ],
+  "projects": [
+    {
+      "name": "sri-lanka-pdpa-skill",
+      "url": "https://github.com/Thulaa123/sri-lanka-pdpa-skill",
+      "description": "Check code against Sri Lanka’s data protection rules before a Git push.",
+      "language": "Python", "color": "#3572A5", "tags": ["AI agents", "Privacy"]
+    },
+    {
+      "name": "route-generator-nextjs",
+      "url": "https://github.com/Thulaa123/route-generator-nextjs",
+      "description": "Create Next.js routes and layouts with one command in your terminal.",
+      "language": "JavaScript", "color": "#F1E05A", "tags": ["Next.js", "npm", "CLI"]
+    },
+    {
+      "name": "pocketbase-docker",
+      "url": "https://github.com/Thulaa123/pocketbase-docker",
+      "description": "Run PocketBase in a Docker container and deploy it to Render.",
+      "language": "Dockerfile", "color": "#384D54", "tags": ["PocketBase", "Docker"]
+    },
+    {
+      "name": "portfolio-plugin-oct",
+      "url": "https://github.com/Thulaa123/portfolio-plugin-oct",
+      "description": "Manage projects in October CMS and serve your portfolio through an API.",
+      "language": "HTML", "color": "#E34C26", "tags": ["October CMS", "API"]
+    }
+  ],
+  "links": [
+    ["Instagram", "Instagram", "https://www.instagram.com/thulaa.code/"],
+    ["GitHub", "Github", "https://github.com/Thulaa123"],
+    ["LinkedIn", "Linkedin", "https://www.linkedin.com/in/thulana-vinnath"],
+    ["Email", "Email", "mailto:vinnath112@gmail.com"]
+  ]
+}
