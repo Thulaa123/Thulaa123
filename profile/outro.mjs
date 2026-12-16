@@ -1,8 +1,8 @@
 import { arrow, heading, icon, move, rect, square, text } from './svg.mjs';
 
-export function projectsTitle(c, t) {
-  return { w: 1280, h: 96, alt: 'Explore all my repositories', url: 'https://github.com/' + c.username + '?tab=repositories',
-    body: heading(t, 'Selected projects') + text(1192, 56, 22, t.muted, 'All repositories', 'end') + arrow(1218, 38, t.grid[4]) };
+export function sectionTitle(t, title, action, url) {
+  return { w: 1280, h: 96, alt: title + ' — ' + action, url,
+    body: heading(t, title) + text(1192, 56, 22, t.muted, action, 'end') + arrow(1218, 38, t.grid[4]) };
 }
 
 export function project(p, t) {

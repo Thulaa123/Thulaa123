@@ -33,8 +33,8 @@ test('the generated README pairs each image with its dark equivalent and descrip
   const read = path => readFile(new URL(path, import.meta.url), 'utf8');
   const markdown = await read('../README.md');
   const images = [...markdown.matchAll(/<source media="\(prefers-color-scheme: dark\)" srcset=".\/profile\/cards\/(.+?)-dark.svg">\s*<img width="\d+%" src=".\/profile\/cards\/\1-light.svg" alt="([^"]+)">/g)];
-  assert.equal(images.length, 16);
-  assert.equal(new Set(images.map(m => m[1])).size, 16);
+  assert.equal(images.length, 17);
+  assert.equal(new Set(images.map(m => m[1])).size, 17);
   const config = JSON.parse(await read('config.json'));
   const urls = config.projects.map(p => p.url).concat(config.links.map(l => l[2]));
   for (const url of urls) assert.ok(markdown.includes('<a href="' + url + '"><picture>'));
@@ -48,4 +48,13 @@ test('the generated README pairs each image with its dark equivalent and descrip
       assert.doesNotMatch(svg.replace(/base64,[^)]+/g, ''), /<script|<foreignObject|href=|url\(https?:|NaN|undefined/);
     }
   }
+});
+
+test('Holopin links the live badge board to the configured collection', async () => {
+  const { holopin } = JSON.parse(await readFile(new URL('config.json', import.meta.url)));
+  const markdown = await readFile(new URL('../README.md', import.meta.url), 'utf8');
+  const board = `<a href="https://holopin.io/@${holopin}"><img width="100%" src="https://holopin.me/${holopin}"`;
+  assert.ok(holopin && markdown.includes(board));
+  assert.ok(markdown.indexOf(board) > markdown.indexOf('project-4-light.svg'));
+  assert.ok(markdown.indexOf(board) < markdown.indexOf('link-1-light.svg'));
 });

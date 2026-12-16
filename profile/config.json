@@ -6,6 +6,7 @@
   "focus": "Google Cloud, AI & web development",
   "location": "Sri Lanka",
   "website": "https://thulana.me/",
+  "holopin": "thulaa123",
   "photo": { "file": "avatar.jpg", "left": 209, "top": 106, "size": 96, "background": 130, "rightEdge": 34 },
   "about": [
     { "message": "Wrote a Google Cloud lab guide for DevFest Sri Lanka", "date": "Dec 2026" },

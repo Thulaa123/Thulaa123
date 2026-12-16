@@ -2,7 +2,7 @@ import { readFile, mkdir, writeFile } from 'node:fs/promises';
 import { esc, svg, themes } from './svg.mjs';
 import { header, about, stack } from './intro.mjs';
 import { stats, languages, streak } from './charts.mjs';
-import { projectsTitle, project, link, footer } from './outro.mjs';
+import { sectionTitle, project, link, footer } from './outro.mjs';
 import { sample } from './metrics.mjs';
 
 const here = new URL('./', import.meta.url);
@@ -24,19 +24,24 @@ function wrap(card, markup) {
   return `<a href="${esc(card.url)}">${markup}</a>`;
 }
 
+const handle = encodeURIComponent(config.holopin);
+const board = { url: 'https://holopin.io/@' + handle };
+const badges = wrap(board, `<img width="100%" src="https://holopin.me/${handle}" alt="${esc(config.fullName)}’s Holopin badge board">`);
 const rows = [['header'], ['about'], ['stack'], ['stats', 'languages'], ['streak'], ['projects'],
-  ['project-1', 'project-2'], ['project-3', 'project-4'], ['link-1', 'link-2', 'link-3', 'link-4'], ['footer']];
+  ['project-1', 'project-2'], ['project-3', 'project-4'], ['holopin'], ['badges'],
+  ['link-1', 'link-2', 'link-3', 'link-4'], ['footer']];
 const preview = [];
 let cards;
 for (const [theme, t] of Object.entries(themes)) {
   cards = {
     header: await header(config, t), about: about(config, t), stack: stack(config, t),
     stats: stats(data, t), languages: languages(data, t), streak: streak(data, t),
-    projects: projectsTitle(config, t), footer: footer(t)
+    projects: sectionTitle(t, 'Selected projects', 'All repositories', 'https://github.com/' + config.username + '?tab=repositories'),
+    holopin: sectionTitle(t, 'Holopin badges', 'View collection', board.url), footer: footer(t)
   };
   config.projects.forEach((p, i) => { cards['project-' + (i + 1)] = project(p, t); });
   config.links.forEach((l, i) => { cards['link-' + (i + 1)] = link(l, t); });
-  const images = {};
+  const images = { badges };
   for (const [key, card] of Object.entries(cards)) {
     const markup = await svg(t, card);
     await writeFile(new URL(key + '-' + theme + '.svg', dir), markup);
@@ -50,6 +55,7 @@ for (const [theme, t] of Object.entries(themes)) {
 const markdown = rows.map(keys => {
   const width = { 1: 100, 2: 49, 4: 23 }[keys.length];
   const pictures = keys.map(key => {
+    if (key === 'badges') return badges;
     const card = cards[key], src = './profile/cards/' + key;
     return wrap(card, `<picture>
     <source media="(prefers-color-scheme: dark)" srcset="${src}-dark.svg">
@@ -74,8 +80,8 @@ input{position:absolute;left:-500px}section{display:grid;gap:16px;padding:23px;b
 .row>*{width:100%}.row>:not(:only-child){width:49%}.row:has(>:nth-child(4))>*{width:23%}img{width:100%;display:block}
 #light:checked~main{background:#fff}#light:checked~main header{color:#1f2328}#light:checked~main section{border-color:#d1d9e0}
 #light:checked~main .dark,#dark:checked~main .light{display:none}
-#dark:checked~main [for=dark],#light:checked~main [for=light]{background:#b81220;color:white}
-input:focus-visible~main label{outline:2px solid #e1141a}
+#dark:checked~main [for=dark],#light:checked~main [for=light]{background:#0750af;color:white}
+input:focus-visible~main label{outline:2px solid #2584f6}
 @media(max-width:630px){section{gap:10px;padding:10px}header{font-size:13px}}
 </style>
 <input type="radio" name="mode" id="dark" checked><input type="radio" name="mode" id="light">

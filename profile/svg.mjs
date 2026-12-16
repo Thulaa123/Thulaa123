@@ -4,16 +4,16 @@ import * as icons from 'simple-icons';
 
 export const themes = {
   dark: {
-    bg: '#140A0B', border: '#2E1A1C', ink: '#FBF3EC', muted: '#A98F8B',
-    grid: ['#24100F', '#5A0D12', '#9A1218', '#E1141A', '#FF5A5E'],
-    face: ['#74101A', '#AF1721', '#E1141A', '#FF5150', '#FF8073', '#FFAB96', '#FFDED0'],
-    chart: ['#FF5A5E', '#FF9C78', '#FFDBAC', '#C4A1EE', '#C64465', '#80575B']
+    bg: '#081526', border: '#1C3654', ink: '#ECF5FF', muted: '#A0B9D3',
+    grid: ['#10243D', '#163E72', '#195CA9', '#2584F6', '#64BBFF'],
+    face: ['#123E82', '#125BB4', '#147CE4', '#359DFF', '#70BFFF', '#A6DDFF', '#E0F5FF'],
+    chart: ['#449DFF', '#57D9EA', '#B7DAFF', '#AC9BFF', '#3BC5AB', '#627E9E']
   },
   light: {
-    bg: '#FBF3EC', border: '#EAD3CC', ink: '#1E0B0C', muted: '#7A5E5A',
-    grid: ['#F1E2DD', '#F7C6BF', '#F08A80', '#E1141A', '#9A0B10'],
-    face: ['#410811', '#780911', '#A70D16', '#D71920', '#EF5046', '#FF8978', '#F7C6BF'],
-    chart: ['#D91420', '#F16A49', '#ECAB57', '#9465B2', '#8C1936', '#BA908B']
+    bg: '#F4F9FF', border: '#CDDEF2', ink: '#0B203C', muted: '#496581',
+    grid: ['#E2EEFC', '#B0D5FF', '#69AFFF', '#2075DA', '#0750AF'],
+    face: ['#071E4F', '#0B3682', '#0B55B9', '#1576E7', '#3D99FD', '#77BAFF', '#B6DEFF'],
+    chart: ['#1569D8', '#10A2C6', '#84BFFF', '#7460CC', '#118B7B', '#8297B4']
   }
 };
 
