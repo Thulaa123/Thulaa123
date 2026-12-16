@@ -21,6 +21,6 @@ text{font-family:'JetBrains Mono',monospace;font-weight:600;font-variant-ligatur
 @keyframes trace{0%,88%,100%{opacity:0}2%,82%{opacity:1}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
-<rect x="1" y="1" width="294" height="98" rx="24" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="2"/>
-<g class="flip" style="animation-delay:80ms"><g transform="translate(60 31) scale(1.5833333333333333)"><g fill="none" stroke="#9A0B10" stroke-width="2" stroke-linecap="round"><rect x="1.5" y="1.5" width="21" height="21" rx="3"/><path d="M6.5 10v8M6.5 6.5v.1M11 10v8m0-4.5c0-5 7-5 7 0V18"/></g></g></g><text x="115" y="59" font-size="25" fill="#1E0B0C" text-anchor="start">LinkedIn</text>
+<rect x="1" y="1" width="294" height="98" rx="24" fill="#F4F9FF" stroke="#CDDEF2" stroke-width="2"/>
+<g class="flip" style="animation-delay:80ms"><g transform="translate(60 31) scale(1.5833333333333333)"><g fill="none" stroke="#0750AF" stroke-width="2" stroke-linecap="round"><rect x="1.5" y="1.5" width="21" height="21" rx="3"/><path d="M6.5 10v8M6.5 6.5v.1M11 10v8m0-4.5c0-5 7-5 7 0V18"/></g></g></g><text x="115" y="59" font-size="25" fill="#0B203C" text-anchor="start">LinkedIn</text>
 </svg>

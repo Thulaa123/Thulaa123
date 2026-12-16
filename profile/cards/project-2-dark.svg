@@ -21,14 +21,14 @@ text{font-family:'JetBrains Mono',monospace;font-weight:600;font-variant-ligatur
 @keyframes trace{0%,88%,100%{opacity:0}2%,82%{opacity:1}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
-<rect x="1" y="1" width="628" height="270" rx="24" fill="#140A0B" stroke="#2E1A1C" stroke-width="2"/>
-<text x="34" y="61" font-size="29" fill="#FBF3EC" text-anchor="start">route-generator-nextjs</text>
-<path d="M573 58l18 -18m-16 0h16v16" stroke="#FF5A5E" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<g class="appear" style="animation-delay:0ms"><text x="34" y="113" font-size="23" fill="#A98F8B" text-anchor="start">Create Next.js routes and layouts with</text></g>
-<g class="appear" style="animation-delay:110ms"><text x="34" y="145" font-size="23" fill="#A98F8B" text-anchor="start">one command in your terminal.</text></g>
-<circle cx="44" cy="220" r="9" stroke="#A98F8B" stroke-width="1" fill="#F1E05A"/>
-<text x="65" y="227" font-size="20" fill="#FBF3EC" text-anchor="start">JavaScript</text>
-<g class="pop" style="animation-delay:330ms"><rect x="533.8" y="201" width="62.2" height="38" rx="8" fill="#24100F"/><text x="564.9" y="227" font-size="19" fill="#FF5A5E" text-anchor="middle">CLI</text></g>
-<g class="pop" style="animation-delay:430ms"><rect x="461.59999999999997" y="201" width="62.2" height="38" rx="8" fill="#24100F"/><text x="492.69999999999993" y="227" font-size="19" fill="#FF5A5E" text-anchor="middle">npm</text></g>
-<g class="pop" style="animation-delay:530ms"><rect x="343.79999999999995" y="201" width="107.8" height="38" rx="8" fill="#24100F"/><text x="397.7" y="227" font-size="19" fill="#FF5A5E" text-anchor="middle">Next.js</text></g>
+<rect x="1" y="1" width="628" height="270" rx="24" fill="#081526" stroke="#1C3654" stroke-width="2"/>
+<text x="34" y="61" font-size="29" fill="#ECF5FF" text-anchor="start">route-generator-nextjs</text>
+<path d="M573 58l18 -18m-16 0h16v16" stroke="#64BBFF" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="appear" style="animation-delay:0ms"><text x="34" y="113" font-size="23" fill="#A0B9D3" text-anchor="start">Create Next.js routes and layouts with</text></g>
+<g class="appear" style="animation-delay:110ms"><text x="34" y="145" font-size="23" fill="#A0B9D3" text-anchor="start">one command in your terminal.</text></g>
+<circle cx="44" cy="220" r="9" stroke="#A0B9D3" stroke-width="1" fill="#F1E05A"/>
+<text x="65" y="227" font-size="20" fill="#ECF5FF" text-anchor="start">JavaScript</text>
+<g class="pop" style="animation-delay:330ms"><rect x="533.8" y="201" width="62.2" height="38" rx="8" fill="#10243D"/><text x="564.9" y="227" font-size="19" fill="#64BBFF" text-anchor="middle">CLI</text></g>
+<g class="pop" style="animation-delay:430ms"><rect x="461.59999999999997" y="201" width="62.2" height="38" rx="8" fill="#10243D"/><text x="492.69999999999993" y="227" font-size="19" fill="#64BBFF" text-anchor="middle">npm</text></g>
+<g class="pop" style="animation-delay:530ms"><rect x="343.79999999999995" y="201" width="107.8" height="38" rx="8" fill="#10243D"/><text x="397.7" y="227" font-size="19" fill="#64BBFF" text-anchor="middle">Next.js</text></g>
 </svg>

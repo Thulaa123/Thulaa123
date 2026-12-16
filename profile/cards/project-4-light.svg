@@ -21,13 +21,13 @@ text{font-family:'JetBrains Mono',monospace;font-weight:600;font-variant-ligatur
 @keyframes trace{0%,88%,100%{opacity:0}2%,82%{opacity:1}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
-<rect x="1" y="1" width="628" height="270" rx="24" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="2"/>
-<text x="34" y="61" font-size="29" fill="#1E0B0C" text-anchor="start">portfolio-plugin-oct</text>
-<path d="M573 58l18 -18m-16 0h16v16" stroke="#9A0B10" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<g class="appear" style="animation-delay:0ms"><text x="34" y="113" font-size="23" fill="#7A5E5A" text-anchor="start">Manage projects in October CMS and</text></g>
-<g class="appear" style="animation-delay:110ms"><text x="34" y="145" font-size="23" fill="#7A5E5A" text-anchor="start">serve your portfolio through an API.</text></g>
-<circle cx="44" cy="220" r="9" stroke="#7A5E5A" stroke-width="1" fill="#E34C26"/>
-<text x="65" y="227" font-size="20" fill="#1E0B0C" text-anchor="start">HTML</text>
-<g class="pop" style="animation-delay:330ms"><rect x="533.8" y="201" width="62.2" height="38" rx="8" fill="#F1E2DD"/><text x="564.9" y="227" font-size="19" fill="#9A0B10" text-anchor="middle">API</text></g>
-<g class="pop" style="animation-delay:430ms"><rect x="370.4" y="201" width="153.4" height="38" rx="8" fill="#F1E2DD"/><text x="447.09999999999997" y="227" font-size="19" fill="#9A0B10" text-anchor="middle">October CMS</text></g>
+<rect x="1" y="1" width="628" height="270" rx="24" fill="#F4F9FF" stroke="#CDDEF2" stroke-width="2"/>
+<text x="34" y="61" font-size="29" fill="#0B203C" text-anchor="start">portfolio-plugin-oct</text>
+<path d="M573 58l18 -18m-16 0h16v16" stroke="#0750AF" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="appear" style="animation-delay:0ms"><text x="34" y="113" font-size="23" fill="#496581" text-anchor="start">Manage projects in October CMS and</text></g>
+<g class="appear" style="animation-delay:110ms"><text x="34" y="145" font-size="23" fill="#496581" text-anchor="start">serve your portfolio through an API.</text></g>
+<circle cx="44" cy="220" r="9" stroke="#496581" stroke-width="1" fill="#E34C26"/>
+<text x="65" y="227" font-size="20" fill="#0B203C" text-anchor="start">HTML</text>
+<g class="pop" style="animation-delay:330ms"><rect x="533.8" y="201" width="62.2" height="38" rx="8" fill="#E2EEFC"/><text x="564.9" y="227" font-size="19" fill="#0750AF" text-anchor="middle">API</text></g>
+<g class="pop" style="animation-delay:430ms"><rect x="370.4" y="201" width="153.4" height="38" rx="8" fill="#E2EEFC"/><text x="447.09999999999997" y="227" font-size="19" fill="#0750AF" text-anchor="middle">October CMS</text></g>
 </svg>

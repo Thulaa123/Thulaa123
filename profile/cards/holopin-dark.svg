@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 96" width="1280" height="96" role="img">
+<title>Holopin badges — View collection</title>
+<style>
+@font-face{font-family:'JetBrains Mono';font-weight:600;src:url(data:font/woff2;base64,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) format('woff2')}
+
+text{font-family:'JetBrains Mono',monospace;font-weight:600;font-variant-ligatures:none}
+.shine{opacity:0}
+@media (prefers-reduced-motion:no-preference){
+  .pop,.flip,.drop,.line,.appear,.shine,.trace,.noise{animation:pop 12s cubic-bezier(.2,.7,.3,1) infinite backwards;transform-box:fill-box;transform-origin:center}
+  .flip{animation-name:flip}.drop{animation-name:drop}.appear{animation-name:appear}
+  .line{animation-name:line;transform-origin:top}.noise{animation-name:noise}
+  .shine{animation-name:shine}.trace{animation-name:trace}
+}
+@keyframes pop{0%,88%,100%{opacity:0;transform:scale(.15)}4%,83%{opacity:1;transform:scale(1)}}
+@keyframes drop{0%{opacity:0;transform:translateY(-18px)}4%,82%{opacity:1;transform:none}87%,100%{opacity:0;transform:translateY(6px)}}
+@keyframes flip{0%,89%,100%{opacity:0;transform:scaleX(0)}5%,82%{opacity:1;transform:scaleX(1)}}
+@keyframes line{0%,90%,100%{transform:scaleY(0)}11%,81%{transform:scaleY(1)}}
+@keyframes appear{0%,88%,100%{opacity:0}4%,83%{opacity:1}}
+@keyframes noise{0%,90%,100%{opacity:.75}11%,79%{opacity:0}}
+@keyframes shine{0%,4%,13%,100%{opacity:0}8%{opacity:.44}}
+@keyframes trace{0%,88%,100%{opacity:0}2%,82%{opacity:1}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x="1" y="1" width="1278" height="94" rx="24" fill="#081526" stroke="#1C3654" stroke-width="2"/>
+<g class="pop" style="animation-delay:0ms"><rect x="36" y="34" width="12" height="12" rx="2" fill="#64BBFF"/></g><g class="pop" style="animation-delay:95ms"><rect x="51" y="34" width="12" height="12" rx="2" fill="#2584F6"/></g><g class="pop" style="animation-delay:190ms"><rect x="36" y="49" width="12" height="12" rx="2" fill="#195CA9"/></g><text x="80" y="58" font-size="30" fill="#ECF5FF" text-anchor="start">Holopin badges</text><text x="1192" y="56" font-size="22" fill="#A0B9D3" text-anchor="end">View collection</text><path d="M1218 56l18 -18m-16 0h16v16" stroke="#64BBFF" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -24,7 +24,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stats-dark.svg">
-    <img width="49%" src="./profile/cards/stats-light.svg" alt="Past year on GitHub: 57 commits, 13 pull requests and 2 issues. 57 stars on original public repositories, 32 public repositories. Logarithmic scale.">
+    <img width="49%" src="./profile/cards/stats-light.svg" alt="Past year on GitHub: 58 commits, 13 pull requests and 2 issues. 57 stars on original public repositories, 32 public repositories. Logarithmic scale.">
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/languages-dark.svg">
@@ -35,14 +35,14 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-dark.svg">
-    <img width="100%" src="./profile/cards/streak-light.svg" alt="1,154 contributions from Dec 14, 2025 to Dec 16, 2026. Current streak: 7 days (Dec 10 – Dec 16, 2026). Longest streak: 17 days (Nov 22 – Dec 8, 2026).">
+    <img width="100%" src="./profile/cards/streak-light.svg" alt="1,155 contributions from Dec 14, 2025 to Dec 16, 2026. Current streak: 7 days (Dec 10 – Dec 16, 2026). Longest streak: 17 days (Nov 22 – Dec 8, 2026).">
   </picture>
 </p>
 
 <p align="center">
   <a href="https://github.com/Thulaa123?tab=repositories"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/projects-dark.svg">
-    <img width="100%" src="./profile/cards/projects-light.svg" alt="Explore all my repositories">
+    <img width="100%" src="./profile/cards/projects-light.svg" alt="Selected projects — All repositories">
   </picture></a>
 </p>
 
@@ -66,6 +66,17 @@
     <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-4-dark.svg">
     <img width="49%" src="./profile/cards/project-4-light.svg" alt="portfolio-plugin-oct (HTML). Manage projects in October CMS and serve your portfolio through an API.">
   </picture></a>
+</p>
+
+<p align="center">
+  <a href="https://holopin.io/@thulaa123"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/holopin-dark.svg">
+    <img width="100%" src="./profile/cards/holopin-light.svg" alt="Holopin badges — View collection">
+  </picture></a>
+</p>
+
+<p align="center">
+  <a href="https://holopin.io/@thulaa123"><img width="100%" src="https://holopin.me/thulaa123" alt="Thulana Vinnath’s Holopin badge board"></a>
 </p>
 
 <p align="center">
