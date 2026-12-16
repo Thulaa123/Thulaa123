@@ -23,8 +23,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stats-dark.svg?v=81f59b2921ca">
-    <img width="49%" src="./profile/cards/stats-light.svg?v=b3a7af5e7746" alt="Past year on GitHub: 58 commits, 13 pull requests and 2 issues. 57 stars on original public repositories, 32 public repositories. Logarithmic scale.">
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stats-dark.svg?v=2a29cb68d75e">
+    <img width="49%" src="./profile/cards/stats-light.svg?v=2ab2d47e43a3" alt="Past year on GitHub: 59 commits, 13 pull requests and 2 issues. 57 stars on original public repositories, 32 public repositories. Logarithmic scale.">
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/languages-dark.svg?v=9c3233ef839d">
@@ -34,8 +34,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-dark.svg?v=d9fe7939be01">
-    <img width="100%" src="./profile/cards/streak-light.svg?v=f2c2cf8cd5e1" alt="1,155 contributions from Dec 14, 2025 to Dec 16, 2026. Current streak: 7 days (Dec 10 – Dec 16, 2026). Longest streak: 17 days (Nov 22 – Dec 8, 2026).">
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-dark.svg?v=e763241e3af0">
+    <img width="100%" src="./profile/cards/streak-light.svg?v=1b85dfa08247" alt="1,156 contributions from Dec 14, 2025 to Dec 16, 2026. Current streak: 7 days (Dec 10 – Dec 16, 2026). Longest streak: 17 days (Nov 22 – Dec 8, 2026).">
   </picture>
 </p>
 
