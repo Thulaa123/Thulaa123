@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 296 100" width="296" height="100" role="img">
+<title>LinkedIn — linkedin.com/in/thulana-vinnath</title>
+<style>
+@font-face{font-family:'JetBrains Mono';font-weight:600;src:url(data:font/woff2;base64,d09GMgABAAAAAAOgAA8AAAAAB2QAAANIAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGiIbHhwoBmA/U1RBVDYAXBEICoQIgyMLFgABNgIkAygEIAWEHAcgG+IFEZWbi8l+JmRzyOr6jLki6horN8wTQdlrVP/owdOX1/+t6kxO0v1BMfONHYS9hN1D/wP45x9+fza0uc4vTkpbAvUBhbqd1OoFwPxfTm81ngfYpxOLEg00ukGf2ss6aqxhkW8dYwkeSIGGgWnD2AUv8EIESAEACEKAIJmK6AVLDnIgDRqNVrYADyAZAB0kClEI/TTdiL4qb0sFMMTsaRcngBhohCXQfLr0opzUAYUQJS/MbVbPBldoyiiTkHQP/SIpkQfZ+fIhaCF9AuQhdmz+K5ABAQqgkweTqh0YOgFi7akRFIOgkgYAAUABA2TAIEAGPJoAqQhQfJrSgoEMZTijkkFRMIDCgWecstM2qrglAUR+LhmpAbAAZAAssA44CaR4drKiyZB9JYWfOVU2a1NmSuHExaykxHqOROy8eX2jByJzH7r4fYq5TlJOtGKLz7nXKX63LuGOjW7BnNs9WMpQz31IUc5y8avZ3b173bG6s5uGGF1KnZUKqKK/S1dXJyvsuCKz29WagW4dHl0yV1x28YvMudBr8GeKtYO3BXMZ9kQbVR0BYfv+4u2vD5m/bE2HjXs2nbNt4hNlaDCql78jNKDs9IorKk4vWz6qtKJSRPGwwcBK5T51XupAKrY2aIjm/hGySlc/WKXk6BGKp+HUZbBB7uorqlY+XC3zV2g17H+5Z2iWC4eG0f6JtrJH/Mn8fcHBHAuXfezxydam0PihsSf1Ww1aC4g6Mtq1MrhM2WmVulF8fsF1efKuL1hwfd4869BC+IBPmBYPoBVoSZMGAbSS96tes9Q7dY3/gTGfAJ7e2bVFpT659WfV5dMuTeN8FACB/0hBqkP8DMXfH9oq7IZhLw8dJmgmaIW2/6Y2wHMEsKwm4AT+EpcZFLDMwiBeCFzgTQaEUpwASip2AUMthtR73SBGNlpJfUqQL0IgBZkgmlpg+Q0HXLQTOIjvqxBLIVuMIkh1gKkNGaJ4ZSzwQnaJcVRDYNENJiuU/i4o5UrFot59tUGjtiS6GI3QWEiepAJcNshtCqIlX4YDpYJnAasKilWwnGUmY47GkKmpdU0lhYtaQWLJlaqoVPN5gupM0OAc8sCd8hu0m38CX9JpK5eMlWwIAA==) format('woff2')}
+
+text{font-family:'JetBrains Mono',monospace;font-weight:600;font-variant-ligatures:none}
+.shine{opacity:0}
+@media (prefers-reduced-motion:no-preference){
+  .pop,.flip,.drop,.line,.appear,.shine,.trace,.noise{animation:pop 12s cubic-bezier(.2,.7,.3,1) infinite backwards;transform-box:fill-box;transform-origin:center}
+  .flip{animation-name:flip}.drop{animation-name:drop}.appear{animation-name:appear}
+  .line{animation-name:line;transform-origin:top}.noise{animation-name:noise}
+  .shine{animation-name:shine}.trace{animation-name:trace}
+}
+@keyframes pop{0%,88%,100%{opacity:0;transform:scale(.15)}4%,83%{opacity:1;transform:scale(1)}}
+@keyframes drop{0%{opacity:0;transform:translateY(-18px)}4%,82%{opacity:1;transform:none}87%,100%{opacity:0;transform:translateY(6px)}}
+@keyframes flip{0%,89%,100%{opacity:0;transform:scaleX(0)}5%,82%{opacity:1;transform:scaleX(1)}}
+@keyframes line{0%,90%,100%{transform:scaleY(0)}11%,81%{transform:scaleY(1)}}
+@keyframes appear{0%,88%,100%{opacity:0}4%,83%{opacity:1}}
+@keyframes noise{0%,90%,100%{opacity:.75}11%,79%{opacity:0}}
+@keyframes shine{0%,4%,13%,100%{opacity:0}8%{opacity:.44}}
+@keyframes trace{0%,88%,100%{opacity:0}2%,82%{opacity:1}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x="1" y="1" width="294" height="98" rx="24" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="2"/>
+<g class="flip" style="animation-delay:80ms"><g transform="translate(60 31) scale(1.5833333333333333)"><g fill="none" stroke="#9A0B10" stroke-width="2" stroke-linecap="round"><rect x="1.5" y="1.5" width="21" height="21" rx="3"/><path d="M6.5 10v8M6.5 6.5v.1M11 10v8m0-4.5c0-5 7-5 7 0V18"/></g></g></g><text x="115" y="59" font-size="25" fill="#1E0B0C" text-anchor="start">LinkedIn</text>
+</svg>

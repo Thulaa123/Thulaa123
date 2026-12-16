@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 630 272" width="630" height="272" role="img">
+<title>pocketbase-docker (Dockerfile). Run PocketBase in a Docker container and deploy it to Render.</title>
+<style>
+@font-face{font-family:'JetBrains Mono';font-weight:600;src:url(data:font/woff2;base64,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) format('woff2')}
+
+text{font-family:'JetBrains Mono',monospace;font-weight:600;font-variant-ligatures:none}
+.shine{opacity:0}
+@media (prefers-reduced-motion:no-preference){
+  .pop,.flip,.drop,.line,.appear,.shine,.trace,.noise{animation:pop 12s cubic-bezier(.2,.7,.3,1) infinite backwards;transform-box:fill-box;transform-origin:center}
+  .flip{animation-name:flip}.drop{animation-name:drop}.appear{animation-name:appear}
+  .line{animation-name:line;transform-origin:top}.noise{animation-name:noise}
+  .shine{animation-name:shine}.trace{animation-name:trace}
+}
+@keyframes pop{0%,88%,100%{opacity:0;transform:scale(.15)}4%,83%{opacity:1;transform:scale(1)}}
+@keyframes drop{0%{opacity:0;transform:translateY(-18px)}4%,82%{opacity:1;transform:none}87%,100%{opacity:0;transform:translateY(6px)}}
+@keyframes flip{0%,89%,100%{opacity:0;transform:scaleX(0)}5%,82%{opacity:1;transform:scaleX(1)}}
+@keyframes line{0%,90%,100%{transform:scaleY(0)}11%,81%{transform:scaleY(1)}}
+@keyframes appear{0%,88%,100%{opacity:0}4%,83%{opacity:1}}
+@keyframes noise{0%,90%,100%{opacity:.75}11%,79%{opacity:0}}
+@keyframes shine{0%,4%,13%,100%{opacity:0}8%{opacity:.44}}
+@keyframes trace{0%,88%,100%{opacity:0}2%,82%{opacity:1}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x="1" y="1" width="628" height="270" rx="24" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="2"/>
+<text x="34" y="61" font-size="29" fill="#1E0B0C" text-anchor="start">pocketbase-docker</text>
+<path d="M573 58l18 -18m-16 0h16v16" stroke="#9A0B10" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="appear" style="animation-delay:0ms"><text x="34" y="113" font-size="23" fill="#7A5E5A" text-anchor="start">Run PocketBase in a Docker container</text></g>
+<g class="appear" style="animation-delay:110ms"><text x="34" y="145" font-size="23" fill="#7A5E5A" text-anchor="start">and deploy it to Render.</text></g>
+<circle cx="44" cy="220" r="9" stroke="#7A5E5A" stroke-width="1" fill="#384D54"/>
+<text x="65" y="227" font-size="20" fill="#1E0B0C" text-anchor="start">Dockerfile</text>
+<g class="pop" style="animation-delay:330ms"><rect x="499.6" y="201" width="96.4" height="38" rx="8" fill="#F1E2DD"/><text x="547.8" y="227" font-size="19" fill="#9A0B10" text-anchor="middle">Docker</text></g>
+<g class="pop" style="animation-delay:430ms"><rect x="347.6" y="201" width="142" height="38" rx="8" fill="#F1E2DD"/><text x="418.6" y="227" font-size="19" fill="#9A0B10" text-anchor="middle">PocketBase</text></g>
+</svg>

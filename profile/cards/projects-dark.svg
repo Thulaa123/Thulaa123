@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 96" width="1280" height="96" role="img">
+<title>Explore all my repositories</title>
+<style>
+@font-face{font-family:'JetBrains Mono';font-weight:600;src:url(data:font/woff2;base64,d09GMgABAAAAAAV0AA8AAAAAClgAAAUdAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGi4bHhwoBmA/U1RBVDYAcBEICoksh1QLJgABNgIkA0gEIAWEHAcgG1MIo6KMTSrI/iLBpqKaHfoitAyjhCYOlWAcp8xDJJxDCp7ZTHjjuGL/fC54/N+vvMmHM5MsILtdhZqLKHsq/ICdtUUWqqosJIOqRHjzn5t+oGJCi0kQqxhqoZYNaBuy8mvhQaj4dXRqfjZ79103Hj5OfcnWiMSiOe8C3zYWbS1XoEUvtgZfdcN4jFSQHcARzGu3TEAY/PsxV//bvOl10brQdktreUlMm0tSg0QkUoInMb1Os0SDRka1tnS4nOD+5MsioAwAqISIiERKZGQI40S5SkKAaVOHNpo4AyBLDAgBgAAzgIs+8NuS0zA1BQoAU/xxui0qkQ59MQZgcW9ZUSTzgCIrlBYHLgwA4I4uVPb3/0e41xRxF9rnT4K2+hx0SSfXfrqCOjTQh/7YRikacOA6PEGrRKgIsaQK4G4HCiJQ161kr0+zC6BGEQbVpQeKMGZCDBUBmlQcpJDifw4fQw9X4xzCO07FycvbTJjST32+RKASQA0A9AHUAnIG5A+aCABC9SCk8umqJZqKilEEb1Jn1Uc7GitazCoqayqaKhrGa8t8r++2LbZpp2+5EA2H0LW/FI/FC/S1L8U5tQWUYj65Djdb8VnpUBiTmx+RAh6O0w1gzwQo3EWuTodCVdIBjPgW8djERgvYQoo27bSu+ZFHUDaXvFstO0f42eo+ikrL1dksbihL6bgAKyc1llJ31lmogH0qNieO80+jGljbSiHDtpmdMPoEfMBiXUbdltnhx5frvWmxD8G6/0QzDQm2qq6kUvUeIS5o9EJxDpZMiu5ryqoMunfv2z7tXU8Lb70T3OosOyz5cLPIhyCF3ptAwj4ub13XSSEGdZv2H8K7t7G/yl8xGHN3agYjClN0bgJgSclOtXJVxD+7gFX7ywdIX2freqgECPMGpW6oZ4teF+bvz0zMQTpGibfL1e81W9Qf1PLtYoqOzUEAslE8NrRvCI+hRo9Dn6qhrx5Kfk/A6pTe46iJyBfUW9QLcmVKs0WTAiJGQqUd6t7SncoRNJoipfeIB0Rtl3USciKRZ5pDq42NbVtatFdbK/8C7rHn6DlY9ejKGPDfnNiq2qfa/WciwMBnEqNgWe0WilyqVzcgT9LIbjgPgShTRKkd0qf0JKeAyYwTuWcN4ScTqv3alG6fSnlOl9KeB56b5zvV6zCiI7GhfV3ikFehM3pPvxksUKQ0W7QbFfI1/RutgREuCeubuwfdmGuQmBjmzjXo1hTKRS0GKuvAuCqjNCks5Ilk/5kNJ06bsrH8gNXmiqA4dxB60g1J7iMOV7LKrG8nLNmh/EGn3RvthyDq6g046vfCvQepg5/h53qtZk9w5Tm7mE27OZzdTcxdubQlE6SqmwKXjaZFTwArmGgXVYHGkjx6Dg1oH1+7h+wKF05/yzCiD4AX3ysnWP3v7udfbaFZt3WxUoqw4E+TQz5A+l+3CJrQUNM0YIqBl0CHuB3vxqOWOoAXRsAK0v8EgFcE1Ngu46r0iNtFFJgcBsmzwA3vC56YcIunKlzhRWZFJ+NhXqKFm5sa01wjUKYBUIm3r11FDtiANGnYFBvKsAkQrh8BGhVFsSNQ9OKGQVMSXEhTSBIowiRIjzQhog8hLgG6P2VSkFKQk7vLr42dXtuW4N/YqKQJw+KLbExDMrPdgBQzJ/4Y5ZVMsiTAFGgAMcR2Aa84y4wh4EsDPZLIRJHik0z8LeWRcExCKyRiFBysTBohhX/wXMgB80W+ICLAEMoW1igABA==) format('woff2')}
+
+text{font-family:'JetBrains Mono',monospace;font-weight:600;font-variant-ligatures:none}
+.shine{opacity:0}
+@media (prefers-reduced-motion:no-preference){
+  .pop,.flip,.drop,.line,.appear,.shine,.trace,.noise{animation:pop 12s cubic-bezier(.2,.7,.3,1) infinite backwards;transform-box:fill-box;transform-origin:center}
+  .flip{animation-name:flip}.drop{animation-name:drop}.appear{animation-name:appear}
+  .line{animation-name:line;transform-origin:top}.noise{animation-name:noise}
+  .shine{animation-name:shine}.trace{animation-name:trace}
+}
+@keyframes pop{0%,88%,100%{opacity:0;transform:scale(.15)}4%,83%{opacity:1;transform:scale(1)}}
+@keyframes drop{0%{opacity:0;transform:translateY(-18px)}4%,82%{opacity:1;transform:none}87%,100%{opacity:0;transform:translateY(6px)}}
+@keyframes flip{0%,89%,100%{opacity:0;transform:scaleX(0)}5%,82%{opacity:1;transform:scaleX(1)}}
+@keyframes line{0%,90%,100%{transform:scaleY(0)}11%,81%{transform:scaleY(1)}}
+@keyframes appear{0%,88%,100%{opacity:0}4%,83%{opacity:1}}
+@keyframes noise{0%,90%,100%{opacity:.75}11%,79%{opacity:0}}
+@keyframes shine{0%,4%,13%,100%{opacity:0}8%{opacity:.44}}
+@keyframes trace{0%,88%,100%{opacity:0}2%,82%{opacity:1}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x="1" y="1" width="1278" height="94" rx="24" fill="#140A0B" stroke="#2E1A1C" stroke-width="2"/>
+<g class="pop" style="animation-delay:0ms"><rect x="36" y="34" width="12" height="12" rx="2" fill="#FF5A5E"/></g><g class="pop" style="animation-delay:95ms"><rect x="51" y="34" width="12" height="12" rx="2" fill="#E1141A"/></g><g class="pop" style="animation-delay:190ms"><rect x="36" y="49" width="12" height="12" rx="2" fill="#9A1218"/></g><text x="80" y="58" font-size="30" fill="#FBF3EC" text-anchor="start">Selected projects</text><text x="1192" y="56" font-size="22" fill="#A98F8B" text-anchor="end">All repositories</text><path d="M1218 56l18 -18m-16 0h16v16" stroke="#FF5A5E" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
