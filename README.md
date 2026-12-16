@@ -23,8 +23,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thulaa123/Thulaa123/main/profile/cards/stats-dark.svg?v=2a29cb68d75e">
-    <img width="49%" src="https://raw.githubusercontent.com/Thulaa123/Thulaa123/main/profile/cards/stats-light.svg?v=2ab2d47e43a3" alt="Past year on GitHub: 59 commits, 13 pull requests and 2 issues. 57 stars on original public repositories, 32 public repositories. Logarithmic scale.">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thulaa123/Thulaa123/main/profile/cards/stats-dark.svg?v=f9f996bde581">
+    <img width="49%" src="https://raw.githubusercontent.com/Thulaa123/Thulaa123/main/profile/cards/stats-light.svg?v=c41d39810c99" alt="Past year on GitHub: 60 commits, 13 pull requests and 2 issues. 57 stars on original public repositories, 32 public repositories. Logarithmic scale.">
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thulaa123/Thulaa123/main/profile/cards/languages-dark.svg?v=9c3233ef839d">
@@ -34,8 +34,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thulaa123/Thulaa123/main/profile/cards/streak-dark.svg?v=e763241e3af0">
-    <img width="100%" src="https://raw.githubusercontent.com/Thulaa123/Thulaa123/main/profile/cards/streak-light.svg?v=1b85dfa08247" alt="1,156 contributions from Dec 14, 2025 to Dec 16, 2026. Current streak: 7 days (Dec 10 – Dec 16, 2026). Longest streak: 17 days (Nov 22 – Dec 8, 2026).">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thulaa123/Thulaa123/main/profile/cards/streak-dark.svg?v=e47c09154c2b">
+    <img width="100%" src="https://raw.githubusercontent.com/Thulaa123/Thulaa123/main/profile/cards/streak-light.svg?v=fe633f78fdee" alt="1,157 contributions from Dec 14, 2025 to Dec 16, 2026. Current streak: 7 days (Dec 10 – Dec 16, 2026). Longest streak: 17 days (Nov 22 – Dec 8, 2026).">
   </picture>
 </p>
 
