@@ -2,76 +2,76 @@
 
 <p align="center">
   <a href="https://thulana.me/"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/header-dark.svg">
-    <img width="100%" src="./profile/cards/header-light.svg" alt="Thulana Vinnath, Software Engineer in Sri Lanka. Google Cloud, AI &amp; web development. Visit my website.">
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/header-dark.svg?v=125773047ead">
+    <img width="100%" src="./profile/cards/header-light.svg?v=7ccbb9dde277" alt="Thulana Vinnath, Software Engineer in Sri Lanka. Google Cloud, AI &amp; web development. Visit my website.">
   </picture></a>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/about-dark.svg">
-    <img width="100%" src="./profile/cards/about-light.svg" alt="About me. Wrote a Google Cloud lab guide for DevFest Sri Lanka (Dec 2026). Published a Sri Lankan privacy guide for coding agents (Dec 2026). Made an npm CLI for Next.js routes and layouts (Aug 2024). Joined GitHub (Dec 2020).">
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/about-dark.svg?v=5896184b25f0">
+    <img width="100%" src="./profile/cards/about-light.svg?v=6ec0d11bab36" alt="About me. Wrote a Google Cloud lab guide for DevFest Sri Lanka (Dec 2026). Published a Sri Lankan privacy guide for coding agents (Dec 2026). Made an npm CLI for Next.js routes and layouts (Aug 2024). Joined GitHub (Dec 2020).">
   </picture>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stack-dark.svg">
-    <img width="100%" src="./profile/cards/stack-light.svg" alt="Tech stack. JavaScript, TypeScript, Python, Go, Dart, PHP, React, Node.js, Flutter, Laravel, Google Cloud, Firebase, Docker, Cloudflare, MongoDB, MySQL">
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stack-dark.svg?v=b5967b1e641c">
+    <img width="100%" src="./profile/cards/stack-light.svg?v=ab0e0db51e76" alt="Tech stack. JavaScript, TypeScript, Python, Go, Dart, PHP, React, Node.js, Flutter, Laravel, Google Cloud, Firebase, Docker, Cloudflare, MongoDB, MySQL">
   </picture>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stats-dark.svg">
-    <img width="49%" src="./profile/cards/stats-light.svg" alt="Past year on GitHub: 58 commits, 13 pull requests and 2 issues. 57 stars on original public repositories, 32 public repositories. Logarithmic scale.">
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stats-dark.svg?v=81f59b2921ca">
+    <img width="49%" src="./profile/cards/stats-light.svg?v=b3a7af5e7746" alt="Past year on GitHub: 58 commits, 13 pull requests and 2 issues. 57 stars on original public repositories, 32 public repositories. Logarithmic scale.">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/languages-dark.svg">
-    <img width="49%" src="./profile/cards/languages-light.svg" alt="Languages by bytes in original public repositories. CSS 62%, JavaScript 23%, HTML 8%, Python 3%, TypeScript 1%, Other 3%">
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/languages-dark.svg?v=9c3233ef839d">
+    <img width="49%" src="./profile/cards/languages-light.svg?v=39941f8fdb3c" alt="Languages by bytes in original public repositories. CSS 62%, JavaScript 23%, HTML 8%, Python 3%, TypeScript 1%, Other 3%">
   </picture>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-dark.svg">
-    <img width="100%" src="./profile/cards/streak-light.svg" alt="1,155 contributions from Dec 14, 2025 to Dec 16, 2026. Current streak: 7 days (Dec 10 – Dec 16, 2026). Longest streak: 17 days (Nov 22 – Dec 8, 2026).">
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-dark.svg?v=d9fe7939be01">
+    <img width="100%" src="./profile/cards/streak-light.svg?v=f2c2cf8cd5e1" alt="1,155 contributions from Dec 14, 2025 to Dec 16, 2026. Current streak: 7 days (Dec 10 – Dec 16, 2026). Longest streak: 17 days (Nov 22 – Dec 8, 2026).">
   </picture>
 </p>
 
 <p align="center">
   <a href="https://github.com/Thulaa123?tab=repositories"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/projects-dark.svg">
-    <img width="100%" src="./profile/cards/projects-light.svg" alt="Selected projects — All repositories">
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/projects-dark.svg?v=4d52649ea23e">
+    <img width="100%" src="./profile/cards/projects-light.svg?v=6185f8251c4e" alt="Selected projects — All repositories">
   </picture></a>
 </p>
 
 <p align="center">
   <a href="https://github.com/Thulaa123/sri-lanka-pdpa-skill"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-1-dark.svg">
-    <img width="49%" src="./profile/cards/project-1-light.svg" alt="sri-lanka-pdpa-skill (Python). Check code against Sri Lanka’s data protection rules before a Git push.">
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-1-dark.svg?v=855ef632f2e3">
+    <img width="49%" src="./profile/cards/project-1-light.svg?v=a7908d193582" alt="sri-lanka-pdpa-skill (Python). Check code against Sri Lanka’s data protection rules before a Git push.">
   </picture></a>
   <a href="https://github.com/Thulaa123/route-generator-nextjs"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-2-dark.svg">
-    <img width="49%" src="./profile/cards/project-2-light.svg" alt="route-generator-nextjs (JavaScript). Create Next.js routes and layouts with one command in your terminal.">
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-2-dark.svg?v=71b219a75b8b">
+    <img width="49%" src="./profile/cards/project-2-light.svg?v=02c5a285af40" alt="route-generator-nextjs (JavaScript). Create Next.js routes and layouts with one command in your terminal.">
   </picture></a>
 </p>
 
 <p align="center">
   <a href="https://github.com/Thulaa123/pocketbase-docker"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-3-dark.svg">
-    <img width="49%" src="./profile/cards/project-3-light.svg" alt="pocketbase-docker (Dockerfile). Run PocketBase in a Docker container and deploy it to Render.">
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-3-dark.svg?v=00077814d10c">
+    <img width="49%" src="./profile/cards/project-3-light.svg?v=ad41f13d8bdd" alt="pocketbase-docker (Dockerfile). Run PocketBase in a Docker container and deploy it to Render.">
   </picture></a>
   <a href="https://github.com/Thulaa123/portfolio-plugin-oct"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-4-dark.svg">
-    <img width="49%" src="./profile/cards/project-4-light.svg" alt="portfolio-plugin-oct (HTML). Manage projects in October CMS and serve your portfolio through an API.">
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-4-dark.svg?v=9863a97ca395">
+    <img width="49%" src="./profile/cards/project-4-light.svg?v=637b12c02eb4" alt="portfolio-plugin-oct (HTML). Manage projects in October CMS and serve your portfolio through an API.">
   </picture></a>
 </p>
 
 <p align="center">
   <a href="https://holopin.io/@thulaa123"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/holopin-dark.svg">
-    <img width="100%" src="./profile/cards/holopin-light.svg" alt="Holopin badges — View collection">
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/holopin-dark.svg?v=23de5169184e">
+    <img width="100%" src="./profile/cards/holopin-light.svg?v=84899f83bd15" alt="Holopin badges — View collection">
   </picture></a>
 </p>
 
@@ -81,26 +81,26 @@
 
 <p align="center">
   <a href="https://www.instagram.com/thulaa.code/"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link-1-dark.svg">
-    <img width="23%" src="./profile/cards/link-1-light.svg" alt="Instagram — instagram.com/thulaa.code/">
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link-1-dark.svg?v=a41906ce1636">
+    <img width="23%" src="./profile/cards/link-1-light.svg?v=5de6f0c6d4f2" alt="Instagram — instagram.com/thulaa.code/">
   </picture></a>
   <a href="https://github.com/Thulaa123"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link-2-dark.svg">
-    <img width="23%" src="./profile/cards/link-2-light.svg" alt="GitHub — github.com/Thulaa123">
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link-2-dark.svg?v=a5db1f0e0861">
+    <img width="23%" src="./profile/cards/link-2-light.svg?v=7af5132c8eac" alt="GitHub — github.com/Thulaa123">
   </picture></a>
   <a href="https://www.linkedin.com/in/thulana-vinnath"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link-3-dark.svg">
-    <img width="23%" src="./profile/cards/link-3-light.svg" alt="LinkedIn — linkedin.com/in/thulana-vinnath">
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link-3-dark.svg?v=d0fb5fb83630">
+    <img width="23%" src="./profile/cards/link-3-light.svg?v=82c03bf0ff2f" alt="LinkedIn — linkedin.com/in/thulana-vinnath">
   </picture></a>
   <a href="mailto:vinnath112@gmail.com"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link-4-dark.svg">
-    <img width="23%" src="./profile/cards/link-4-light.svg" alt="Email — vinnath112@gmail.com">
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link-4-dark.svg?v=9d40089cea3a">
+    <img width="23%" src="./profile/cards/link-4-light.svg?v=82c550189d44" alt="Email — vinnath112@gmail.com">
   </picture></a>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/footer-dark.svg">
-    <img width="100%" src="./profile/cards/footer-light.svg" alt="git push origin main — Everything up-to-date">
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/footer-dark.svg?v=b346dc43b44f">
+    <img width="100%" src="./profile/cards/footer-light.svg?v=5ef4fa4fd747" alt="git push origin main — Everything up-to-date">
   </picture>
 </p>

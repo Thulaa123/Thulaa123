@@ -1,3 +1,4 @@
+import { createHash } from 'node:crypto';
 import { readFile, mkdir, writeFile } from 'node:fs/promises';
 import { esc, svg, themes } from './svg.mjs';
 import { header, about, stack } from './intro.mjs';
@@ -31,8 +32,10 @@ const rows = [['header'], ['about'], ['stack'], ['stats', 'languages'], ['streak
   ['project-1', 'project-2'], ['project-3', 'project-4'], ['holopin'], ['badges'],
   ['link-1', 'link-2', 'link-3', 'link-4'], ['footer']];
 const preview = [];
+const sources = {};
 let cards;
 for (const [theme, t] of Object.entries(themes)) {
+  sources[theme] = {};
   cards = {
     header: await header(config, t), about: about(config, t), stack: stack(config, t),
     stats: stats(data, t), languages: languages(data, t), streak: streak(data, t),
@@ -44,7 +47,11 @@ for (const [theme, t] of Object.entries(themes)) {
   const images = { badges };
   for (const [key, card] of Object.entries(cards)) {
     const markup = await svg(t, card);
-    await writeFile(new URL(key + '-' + theme + '.svg', dir), markup);
+    const file = key + '-' + theme + '.svg';
+    await writeFile(new URL(file, dir), markup);
+    // Keep unchanged cards cacheable while refreshing those whose artwork changed.
+    const version = createHash('sha256').update(markup).digest('hex').slice(0, 12);
+    sources[theme][key] = './profile/cards/' + file + '?v=' + version;
     const src = 'data:image/svg+xml;base64,' + Buffer.from(markup).toString('base64');
     images[key] = wrap(card, `<img alt="${esc(card.alt)}" src="${src}">`);
   }
@@ -56,10 +63,10 @@ const markdown = rows.map(keys => {
   const width = { 1: 100, 2: 49, 4: 23 }[keys.length];
   const pictures = keys.map(key => {
     if (key === 'badges') return badges;
-    const card = cards[key], src = './profile/cards/' + key;
+    const card = cards[key];
     return wrap(card, `<picture>
-    <source media="(prefers-color-scheme: dark)" srcset="${src}-dark.svg">
-    <img width="${width}%" src="${src}-light.svg" alt="${esc(card.alt)}">
+    <source media="(prefers-color-scheme: dark)" srcset="${sources.dark[key]}">
+    <img width="${width}%" src="${sources.light[key]}" alt="${esc(card.alt)}">
   </picture>`);
   });
   return '<p align="center">\n  ' + pictures.join('\n  ') + '\n</p>';
