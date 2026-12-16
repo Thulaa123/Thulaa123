@@ -33,6 +33,8 @@ const rows = [['header'], ['about'], ['stack'], ['stats', 'languages'], ['streak
   ['link-1', 'link-2', 'link-3', 'link-4'], ['footer']];
 const preview = [];
 const sources = {};
+// GitHub's relative image redirect drops query parameters. Link to the raw host directly.
+const cardRoot = `https://raw.githubusercontent.com/${config.username}/${config.username}/main/profile/cards/`;
 let cards;
 for (const [theme, t] of Object.entries(themes)) {
   sources[theme] = {};
@@ -51,7 +53,7 @@ for (const [theme, t] of Object.entries(themes)) {
     await writeFile(new URL(file, dir), markup);
     // Keep unchanged cards cacheable while refreshing those whose artwork changed.
     const version = createHash('sha256').update(markup).digest('hex').slice(0, 12);
-    sources[theme][key] = './profile/cards/' + file + '?v=' + version;
+    sources[theme][key] = cardRoot + file + '?v=' + version;
     const src = 'data:image/svg+xml;base64,' + Buffer.from(markup).toString('base64');
     images[key] = wrap(card, `<img alt="${esc(card.alt)}" src="${src}">`);
   }

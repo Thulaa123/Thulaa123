@@ -33,10 +33,11 @@ test('language chart allocates exactly 100 squares, including the long tail', ()
 test('the generated README pairs each image with its dark equivalent and descriptive text', async () => {
   const read = path => readFile(new URL(path, import.meta.url), 'utf8');
   const markdown = await read('../README.md');
-  const images = [...markdown.matchAll(/<source media="\(prefers-color-scheme: dark\)" srcset=".\/profile\/cards\/(.+?)-dark\.svg\?v=[a-f0-9]{12}">\s*<img width="\d+%" src=".\/profile\/cards\/\1-light\.svg\?v=[a-f0-9]{12}" alt="([^"]+)">/g)];
+  const images = [...markdown.matchAll(/<source media="\(prefers-color-scheme: dark\)" srcset="https:\/\/raw\.githubusercontent\.com\/[^/]+\/[^/]+\/main\/profile\/cards\/(.+?)-dark\.svg\?v=[a-f0-9]{12}">\s*<img width="\d+%" src="https:\/\/raw\.githubusercontent\.com\/[^/]+\/[^/]+\/main\/profile\/cards\/\1-light\.svg\?v=[a-f0-9]{12}" alt="([^"]+)">/g)];
   assert.equal(images.length, 17);
   assert.equal(new Set(images.map(m => m[1])).size, 17);
   const config = JSON.parse(await read('config.json'));
+  const root = `https://raw.githubusercontent.com/${config.username}/${config.username}/main/profile/cards/`;
   const urls = config.projects.map(p => p.url).concat(config.links.map(l => l[2]));
   for (const url of urls) assert.ok(markdown.includes('<a href="' + url + '"><picture>'));
   if (process.env.GITHUB_ACTIONS) assert.doesNotMatch(markdown, /Sample data/);
@@ -44,7 +45,7 @@ test('the generated README pairs each image with its dark equivalent and descrip
     for (const theme of ['dark', 'light']) {
       const svg = await read('cards/' + key + '-' + theme + '.svg');
       const version = createHash('sha256').update(svg).digest('hex').slice(0, 12);
-      assert.ok(markdown.includes(key + '-' + theme + '.svg?v=' + version));
+      assert.ok(markdown.includes(root + key + '-' + theme + '.svg?v=' + version));
       assert.match(svg, /data:font\/woff2;base64,/);
       assert.match(svg, /prefers-reduced-motion:reduce/);
       assert.match(svg, /@keyframes/);
