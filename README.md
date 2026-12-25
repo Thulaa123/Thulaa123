@@ -34,8 +34,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thulaa123/Thulaa123/main/profile/cards/streak-dark.svg?v=8b340d1be374">
-    <img width="100%" src="https://raw.githubusercontent.com/Thulaa123/Thulaa123/main/profile/cards/streak-light.svg?v=50ceb574fc42" alt="1,173 contributions from Dec 21, 2025 to Dec 24, 2026. Current streak: 0 days (No active days). Longest streak: 17 days (Nov 22 – Dec 8, 2026).">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thulaa123/Thulaa123/main/profile/cards/streak-dark.svg?v=83cd0fad18cb">
+    <img width="100%" src="https://raw.githubusercontent.com/Thulaa123/Thulaa123/main/profile/cards/streak-light.svg?v=16fd629147cf" alt="1,219 contributions from Dec 21, 2025 to Dec 25, 2026. Current streak: 4 days (Dec 22 – Dec 25, 2026). Longest streak: 17 days (Nov 22 – Dec 8, 2026).">
   </picture>
 </p>
 
