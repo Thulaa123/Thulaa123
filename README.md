@@ -23,19 +23,19 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thulaa123/Thulaa123/main/profile/cards/stats-dark.svg?v=813661e51b8f">
-    <img width="49%" src="https://raw.githubusercontent.com/Thulaa123/Thulaa123/main/profile/cards/stats-light.svg?v=5986f472b056" alt="Past year on GitHub: 63 commits, 13 pull requests and 2 issues. 63 stars on original public repositories, 34 public repositories. Logarithmic scale.">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thulaa123/Thulaa123/main/profile/cards/stats-dark.svg?v=86ddfd99d2d7">
+    <img width="49%" src="https://raw.githubusercontent.com/Thulaa123/Thulaa123/main/profile/cards/stats-light.svg?v=e59011bdbe43" alt="Past year on GitHub: 69 commits, 13 pull requests and 2 issues. 63 stars on original public repositories, 35 public repositories. Logarithmic scale.">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thulaa123/Thulaa123/main/profile/cards/languages-dark.svg?v=0cbd2137ed22">
-    <img width="49%" src="https://raw.githubusercontent.com/Thulaa123/Thulaa123/main/profile/cards/languages-light.svg?v=f26997bac02f" alt="Languages by bytes in original public repositories. CSS 61%, JavaScript 24%, HTML 8%, Python 3%, TypeScript 1%, Other 3%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thulaa123/Thulaa123/main/profile/cards/languages-dark.svg?v=71224032d5c5">
+    <img width="49%" src="https://raw.githubusercontent.com/Thulaa123/Thulaa123/main/profile/cards/languages-light.svg?v=2b09fec3966f" alt="Languages by bytes in original public repositories. CSS 60%, JavaScript 23%, HTML 9%, Python 4%, TypeScript 1%, Other 3%">
   </picture>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thulaa123/Thulaa123/main/profile/cards/streak-dark.svg?v=a09b8373aa39">
-    <img width="100%" src="https://raw.githubusercontent.com/Thulaa123/Thulaa123/main/profile/cards/streak-light.svg?v=86c2e2a0a5de" alt="1,231 contributions from Dec 28, 2025 to Dec 28, 2026. Current streak: 1 day (Dec 28, 2026). Longest streak: 17 days (Nov 22 – Dec 8, 2026).">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thulaa123/Thulaa123/main/profile/cards/streak-dark.svg?v=2b0e849fa3d6">
+    <img width="100%" src="https://raw.githubusercontent.com/Thulaa123/Thulaa123/main/profile/cards/streak-light.svg?v=5ae6718126f2" alt="1,239 contributions from Dec 28, 2025 to Dec 29, 2026. Current streak: 2 days (Dec 28 – Dec 29, 2026). Longest streak: 17 days (Nov 22 – Dec 8, 2026).">
   </picture>
 </p>
 
